@@ -40,15 +40,11 @@ Vendix Backend es la API REST que centraliza la lógica de negocio, autenticaci�
 
 ## Tecnologías
 
-| Área | Tecnología |
-|---|---|
-| Runtime | Node.js 20+ |
-| Framework | Express |
-| Base de datos | TiDB Cloud, compatible con MySQL |
-| Autenticación | JWT y contraseñas con hash |
-| IA | Azure AI Foundry — GPT-5-mini |
-| Pruebas | Suite automatizada y pruebas de humo |
-| Despliegue | Render |
+* **Frontend:** React 18.3 · React DOM 18.3 · Vite 5.4 · Chart.js 4.4 · `xlsx-js-style` 1.2 · PWA
+* **Backend:** Node.js 20+ · Express 4.21 · JWT (`jsonwebtoken` 9.0) · `cors` 2.8 · `dotenv` 16.4 · Azure AI Foundry (`GPT-5-mini`)
+* **Base de datos:** TiDB Cloud (compatible con MySQL 8) / MySQL 8 local · `mysql2` 3.11
+* **Infraestructura y despliegue:** Render (Backend) · Netlify (Frontend en `vendixapp.online`) · Docker / Docker Compose
+* **Herramientas y pruebas:** Git / GitHub · Suite de pruebas automatizadas y pruebas de humo (Node.js 22.13+)
 
 ## Arquitectura
 
@@ -178,18 +174,24 @@ Documentacion/       documentación del proyecto e imágenes UML
 FASE 1/ FASE 2/ FASE 3/ evidencias y entregables académicos
 ```
 
+## Integrantes y roles
 
-## Equipo
-
-| Integrante | Responsabilidad principal |
+| Integrante | Roles |
 |---|---|
-| Esteban Guajardo | Frontend, interfaz UX/UI y usabilidad |
-| Daniel Troncoso | Backend, base de datos, IA y despliegue |
-
+| Esteban Andrés Guajardo Riveros | Desarrollo Frontend, Diseño UX/UI, Usabilidad, QA y Documentación |
+| Daniel Esteban Troncoso Arriagada | Líder Técnico, Desarrollo Backend, Base de Datos, Integración IA y Despliegue |
 
 ## Metodología
 
-Scrum, con sprints de dos semanas y artefactos como Product Backlog, Sprint Backlog, Definition of Done y retrospectivas. El equipo priorizó funcionalidades, distribuyó tareas, revisó avances y ajustó el trabajo durante el desarrollo.
+El proyecto se desarrolló utilizando la metodología ágil **Scrum**, organizada en sprints de dos semanas.
+
+* **¿Por qué la elegimos?** Porque permite entregar avances funcionales de forma incremental, priorizar rápidamente las funcionalidades de mayor valor para comerciantes y adaptar el alcance y la carga de trabajo de manera flexible en un equipo de dos integrantes.
+* **Ubicación de los documentos en el repositorio:** Todos los artefactos ágiles se encuentran en la carpeta `Documentacion/` (y respaldados en `FASE 2/`):
+  * **Product Vision:** `Documentacion/Product_Vision_Vendix.docx` (y `.md`)
+  * **Product Backlog:** `Documentacion/Product_Backlog_Vendix.docx` (y `.md`)
+  * **Sprint Backlog:** `Documentacion/Sprint_Backlog_Vendix.docx` (y `.md`)
+  * **Definition of Done:** `Documentacion/Definition_of_Done_Vendix.docx` (y `.md`)
+  * **Retrospectivas:** `Documentacion/Retrospectivas_Vendix.docx` (y `.md`)
 
 ## Estado del proyecto
 
