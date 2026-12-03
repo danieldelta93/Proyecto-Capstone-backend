@@ -14,11 +14,9 @@ Proyecto APT · Ingeniería en Informática · Duoc UC Valparaíso
   <img alt="JWT" src="https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white">
 </p>
 
-
 ## Descripción
 
 Vendix Backend es la API REST que centraliza la lógica de negocio, autenticación, validaciones y acceso a datos de Vendix. Se comunica con el frontend React y almacena la información en una base de datos compatible con MySQL, desplegada en TiDB Cloud. También integra Azure AI Foundry para el asistente inteligente.
-
 
 ## Evidencias visuales
 
